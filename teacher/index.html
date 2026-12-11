@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'self'">
+  <title>Teacher Page · Pixie's Pixels</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="game-page teacher-page">
+  <header class="topbar">
+    <a class="back" href="../">← Studio</a>
+    <h1>Teacher page</h1>
+  </header>
+
+  <main class="game teacher">
+    <section class="share-card">
+      <div class="share-text">
+        <h2>Share the site</h2>
+        <p class="site-url">gdrutz-blip.github.io/unit4game</p>
+        <p>Post the link in Google Classroom, or write it on the board. Students type the address on a Chromebook or a phone.</p>
+        <div class="actions no-print">
+          <button type="button" class="btn primary" id="print-page">Print this page</button>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>How to use it</h2>
+      <ul>
+        <li><strong>After each lesson:</strong> every lesson (Day 1 and Day 2) has its own game. Students play it to review, in class as an early-finisher task or at home.</li>
+        <li><strong>At home:</strong> post the link in Google Classroom with the lesson’s game named, for example “Play Tile Match after Lesson 6.”</li>
+        <li><strong>Mid-unit review:</strong> the Checkpoint Boss mixes Lessons 1 to 5.</li>
+        <li><strong>Unit review:</strong> students pick the games for the lessons they found hardest, then try the Launch Day boss. It mixes all 12 lessons and asks them to pick the tool first.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>How each game works</h2>
+      <ul>
+        <li>Each round has 6 questions (the Launch Day boss has 8). The numbers are new every time and kept friendly for no-calculator work.</li>
+        <li>After <strong>one</strong> wrong try, students get a hint that uses the lesson’s key move. Many common mistakes get their own feedback, for example 0.9 + 0.2 written as 0.11, adding the rate to step 0 instead of multiplying, forgetting a lone c is 1c, or not flipping the sign when dividing by a negative.</li>
+        <li>After a <strong>second</strong> wrong try, the game shows the worked solution. Students can then press <strong>Try a similar one</strong> for the same kind of question with new numbers. Practice questions don’t change their points.</li>
+        <li>Scoring: 2 points for a first-try answer, 1 for a second try. A finished round earns 1 to 3 stars, and the game’s level on the home screen gets a star.</li>
+        <li>Expressions, equations and inequalities are typed, for example <code>5n + 20</code>, <code>x = 3</code> or <code>n &gt;= 7</code>. Equivalent answers count: 20 + 5n, 5*n + 20 and x = 3 or just 3. Expressions must be fully simplified. Inequality answers also have ≥ and ≤ buttons.</li>
+        <li>There are no timers. Nothing flashes.</li>
+        <li><strong>Calculator:</strong> every game has an optional 🧮 Calculator button in the top bar. It is closed until a student opens it. To turn it off for the whole site (for example before the test), set <code>ENABLED = false</code> at the top of <code>assets/js/calculator.js</code> in the repo and push.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>The games</h2>
+      <div class="table-wrap">
+        <table class="teacher-table">
+          <thead><tr><th scope="col">Lesson</th><th scope="col">Game</th><th scope="col">Expectation</th><th scope="col">Students practise</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td><a href="../pattern-race/">Pattern Race</a></td><td>C1.1</td><td>Rate of change and initial value from a table (growing and shrinking), linear or not, and the value at a later step.</td></tr>
+            <tr><td>2</td><td><a href="../quick-draw/">Equation Quick Draw</a></td><td>C1.2</td><td>Writing the expression from a table, a story or a dot graph, writing the equation x = rn + b, and matching a table to its rule.</td></tr>
+            <tr><td>3</td><td><a href="../rule-breaker/">Rule Breaker</a></td><td>C1.3</td><td>Predicting a value from the rule, working backwards to find the step, “is it ever exactly…?”, and the first step that is more than a target (round up).</td></tr>
+            <tr><td>4</td><td><a href="../decimal-ladder/">Decimal Ladder</a></td><td>C1.4</td><td>Decimal and fraction rates, the next term across a whole number (0.9 + 0.2 is 1.1, not 0.11), rules with decimals, and a timer that counts down by 1/2.</td></tr>
+            <tr><td>5</td><td><a href="../target-score/">Target Score</a></td><td>C2.2</td><td>Substituting into expressions with several variables, negatives in brackets, decimals and fractions, and comparing two players’ scores.</td></tr>
+            <tr><td>Mid-unit</td><td><a href="../checkpoint-boss/">Checkpoint Boss (boss)</a></td><td>C1.1 to C2.2</td><td>A mix of Lessons 1 to 5, plus “which tool?” questions like the toolkit’s table.</td></tr>
+            <tr><td>6</td><td><a href="../tile-match/">Tile Match</a></td><td>C2.1</td><td>Combining like terms with positive, negative and decimal coefficients, a lone c as 1c, and spotting the expression that doesn’t simplify the same way.</td></tr>
+            <tr><td>7</td><td><a href="../binomial-builder/">Binomial Builder</a></td><td>C2.1</td><td>Adding two or three binomials, perimeters of triangles and rectangles, the missing binomial, and evaluating the total.</td></tr>
+            <tr><td>8</td><td><a href="../balance-it/">Balance It</a></td><td>C2.3</td><td>One-step and two-step equations, negative answers, k − ax, x/d + b and fraction coefficients, and a countdown story T − cn = L.</td></tr>
+            <tr><td>9</td><td><a href="../equal-plans/">Equal Plans</a></td><td>C2.3</td><td>Variables on both sides, combining first, two phone-plan style stories, negatives on both sides, decimals, and how many solutions.</td></tr>
+            <tr><td>10</td><td><a href="../number-line-dash/">Number Line Dash</a></td><td>C2.4</td><td>Solving inequalities, graphing them (open or closed dot, which way), reading a number line, flipping the sign for a negative coefficient, “at least” stories, and testing a value.</td></tr>
+            <tr><td>11</td><td><a href="../predict-duel/">Predict Duel</a></td><td>C3.1</td><td>Predicting Python output: len, sum, max, min, range, the mean, counting loops with if, and which line does what.</td></tr>
+            <tr><td>12</td><td><a href="../fix-the-code/">Fix the Code</a></td><td>C3.2</td><td>Altering code: a running total, the classic total = c bug, totals with if, best-so-far, and a loop instead of repeated lines.</td></tr>
+            <tr><td>Review</td><td><a href="../launch-boss/">Launch Day Boss (boss)</a></td><td>All</td><td>Multi-step problems from all 12 lessons. Students pick the tool first, then solve.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>Matches the Unit 4 materials</h2>
+      <ul>
+        <li>The story is the unit’s: Pixie builds Pixel Run at Pixie’s Pixels game studio. Several games share names with the card games in the Day 2 handouts.</li>
+        <li>Patterns use the handouts’ form: rate × n + initial value, with step 0 as the initial value.</li>
+        <li>Python questions use the same commands as Lessons 11 and 12: lists, len, sum, max, min, for loops, if, and print.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Privacy</h2>
+      <ul>
+        <li>No logins, no accounts and no names. Nothing students type is sent anywhere. The site is set up to block it from contacting any server.</li>
+        <li>Stars are saved only in the browser on that device. On a shared Chromebook, use <strong>Reset my stars</strong> at the bottom of the home screen.</li>
+        <li>Because stars stay on the device, the site can’t show you student results. Ask students to show you their stars, or use your exit tickets.</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="../assets/js/teacher.js"></script>
+</body>
+</html>
